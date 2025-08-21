@@ -1,0 +1,169 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #f8f9fa; /* Light text color for contrast */
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1a2a33);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+    height: 100vh;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+section {
+    padding: 80px 0;
+}
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #2c3e50;
+}
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+/* --- Glassmorphism Effect --- */
+.glass-nav, .glass-card, .skill-card, .form-control {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+
+/* --- Navbar --- */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+.nav-link {
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #0d6efd; /* Bootstrap primary color */
+}
+
+
+/* --- Hero Section --- */
+#hero {
+    height: 100vh;
+    color: white;
+}
+#hero h1 {
+    font-weight: 700;
+}
+
+
+/* --- Buttons --- */
+.btn-glow {
+    box-shadow: 0 0 5px #0d6efd, 0 0 10px #0d6efd, 0 0 15px #0d6efd;
+    transition: box-shadow 0.3s ease-in-out;
+}
+.btn-glow:hover {
+    box-shadow: 0 0 10px #0d6efd, 0 0 20px #0d6efd, 0 0 30px #0d6efd;
+}
+
+
+/* --- About Section --- */
+.profile-pic {
+    border: 5px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+
+/* --- Skills Section --- */
+.bg-light-alpha {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+.skill-card {
+    padding: 30px;
+    border-radius: 15px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.skill-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+}
+.skill-card i {
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+
+/* --- Projects Section --- */
+.project-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+.project-card .card-body {
+    color: #e0e0e0;
+}
+.project-card .card-title {
+    color: white;
+}
+
+
+/* --- Contact Form --- */
+.form-control {
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+}
+.form-control::placeholder {
+    color: #ccc;
+}
+.form-control:focus {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.5);
+}
+
+
+/* --- Footer --- */
+footer {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.social-icon {
+    color: #f8f9fa;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+.social-icon:hover {
+    color: #0d6efd;
+}
+
+
+/* --- Modal Styling --- */
+.modal-content {
+    background-color: #2c3e50; /* Dark background for the modal */
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.modal-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.btn-close {
+    filter: invert(1); /* Makes the 'X' button white */
+}
